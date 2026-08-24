@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    char sentence[200];
+    char oldChar, newChar;
+    int i = 0;
+
+    printf("Enter a sentence: ");
+    fgets(sentence, sizeof(sentence), stdin);
+
+    printf("Enter the character to replace: ");
+    scanf(" %c", &oldChar);
+
+    printf("Enter the new character: ");
+    scanf(" %c", &newChar);
+
+    while (sentence[i] != '\0') {
+        if (sentence[i] == oldChar) {
+            sentence[i] = newChar;
+        }
+        i++;
+    }
+
+    printf("Modified sentence: %s", sentence);
+
+    return 0;
+}
