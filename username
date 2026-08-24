@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    char username1[50], username2[50];
+    int i = 0, identical = 1;
+
+    printf("Enter first username: ");
+    scanf("%s", username1);
+
+    printf("Enter second username: ");
+    scanf("%s", username2);
+
+    while (username1[i] != '\0' || username2[i] != '\0') {
+        if (username1[i] != username2[i]) {
+            identical = 0;
+            break;
+        }
+        i++;
+    }
+
+    if (identical)
+        printf("The usernames are identical.\n");
+    else
+        printf("The usernames are not identical.\n");
+
+    return 0;
+}
