@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main()
+{
+    char subject[200];
+    int i;
+
+    printf("Enter email subject: ");
+    fgets(subject, sizeof(subject), stdin);
+
+    for (i = 0; subject[i] != '\0'; i++)
+    {
+        if (subject[i] >= 'a' && subject[i] <= 'z')
+        {
+            subject[i] = subject[i] - 32;
+        }
+    }
+
+    printf("Uppercase subject: %s", subject);
+
+    return 0;
+}
