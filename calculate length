@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main()
+{
+    char product[100];
+    int length = 0;
+
+    printf("Enter the product name: ");
+    fgets(product, sizeof(product), stdin);
+
+    while (product[length] != '\0' && product[length] != '\n')
+    {
+        length++;
+    }
+
+    printf("Length of the product name = %d\n", length);
+
+    return 0;
+}
