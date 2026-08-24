@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main()
+{
+    char company[100];
+    int i;
+
+    printf("Enter company name: ");
+    fgets(company, sizeof(company), stdin);
+
+    for (i = 0; company[i] != '\0'; i++)
+    {
+        if (company[i] >= 'A' && company[i] <= 'Z')
+        {
+            company[i] = company[i] + 32;
+        }
+    }
+
+    printf("Lowercase company name: %s", company);
+
+    return 0;
+}
